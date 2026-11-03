@@ -154,6 +154,10 @@ devenv tasks run dev:test
 
 [AGENTS.md](AGENTS.md) maps the code, [CONTRIBUTING.md](CONTRIBUTING.md) has upstream's notes on running a second isolated installation, and [docs/releases.md](docs/releases.md) covers signing and publishing a release.
 
+## Project background
+
+- [codex-switch fork project overview](https://chabot.dev/projects/#codex-switch) on Chris Chabot’s site.
+
 ## Credits and licence
 
 joshp123 created Codex Switch and built the proxy, routing, menu app and deployment path that this fork builds on. The OpenAI and Claude marks in the menu and much of the menu's design come from [OpenUsage](https://github.com/robinebers/openusage) by Robin Ebers, used under the MIT licence (copyright 2026 Robin Ebers).
