@@ -71,7 +71,7 @@ func CreateClaudeProxyCertificate(dataDirectory string) (tls.Certificate, error)
 			return tls.Certificate{}, err
 		}
 	}
-	key, err := ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
+	key, err := ecdsa.GenerateKey(elliptic.P384(), rand.Reader)
 	if err != nil {
 		return tls.Certificate{}, err
 	}
@@ -92,7 +92,7 @@ func CreateClaudeProxyCertificate(dataDirectory string) (tls.Certificate, error)
 }
 
 func generateClaudeProxyAuthority() ([]byte, error) {
-	key, err := ecdsa.GenerateKey(elliptic.P256(), rand.Reader)
+	key, err := ecdsa.GenerateKey(elliptic.P384(), rand.Reader)
 	if err != nil {
 		return nil, err
 	}

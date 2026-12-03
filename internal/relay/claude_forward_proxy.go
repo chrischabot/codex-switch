@@ -175,7 +175,7 @@ func (proxy *ClaudeForwardProxy) ServeHTTP(writer http.ResponseWriter, request *
 func (proxy *ClaudeForwardProxy) serveDecryptedConnection(connection net.Conn, tracked *claudeProxyConnection) {
 	listener := &singleTunnelListener{connection: connection, closed: make(chan struct{}), stopAccept: make(chan struct{})}
 	listener.connection = tls.Server(&closeTrackedTunnelConnection{Conn: connection, listener: listener}, &tls.Config{
-		Certificates: []tls.Certificate{proxy.certificate}, MinVersion: tls.VersionTLS12,
+		Certificates: []tls.Certificate{proxy.certificate}, MinVersion: tls.VersionTLS13,
 		NextProtos: []string{"http/1.1"},
 	})
 	server := NewClientServer(http.HandlerFunc(func(writer http.ResponseWriter, request *http.Request) {
